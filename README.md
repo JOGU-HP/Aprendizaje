@@ -10,7 +10,7 @@ La desicion de tratar de aprender 2 disciplinas es complicada, requiere bastante
 
 Mi plan de estudios es el siguiente
 
--Primer paso, aprender a moverme por la terminal de linux, prpbando diferentes distros, como Ubuntu Server, Debian y Red Hat cuando la experiencia adquirida sea mayor
+-Primer paso, aprender a moverme por la terminal de linux, probando diferentes distros, como Ubuntu Server, Debian y Red Hat cuando la experiencia adquirida sea mayor
 
 -Aprender lo referente e importante sobre Ubuntu Server, permisos, usuarios, IP, todo lo referente
 
